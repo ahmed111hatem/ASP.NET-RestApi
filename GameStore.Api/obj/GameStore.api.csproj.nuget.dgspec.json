@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/mostafakamaal/Desktop/ASP.NET RestAPI/GameStore.api/GameStore.api.csproj": {}
+    "/Users/mostafakamaal/Desktop/ASP.NET RestAPI/GameStore.Api/GameStore.api.csproj": {}
   },
   "projects": {
-    "/Users/mostafakamaal/Desktop/ASP.NET RestAPI/GameStore.api/GameStore.api.csproj": {
+    "/Users/mostafakamaal/Desktop/ASP.NET RestAPI/GameStore.Api/GameStore.api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/mostafakamaal/Desktop/ASP.NET RestAPI/GameStore.api/GameStore.api.csproj",
+        "projectUniqueName": "/Users/mostafakamaal/Desktop/ASP.NET RestAPI/GameStore.Api/GameStore.api.csproj",
         "projectName": "GameStore.api",
-        "projectPath": "/Users/mostafakamaal/Desktop/ASP.NET RestAPI/GameStore.api/GameStore.api.csproj",
+        "projectPath": "/Users/mostafakamaal/Desktop/ASP.NET RestAPI/GameStore.Api/GameStore.api.csproj",
         "packagesPath": "/Users/mostafakamaal/.nuget/packages/",
-        "outputPath": "/Users/mostafakamaal/Desktop/ASP.NET RestAPI/GameStore.api/obj/",
+        "outputPath": "/Users/mostafakamaal/Desktop/ASP.NET RestAPI/GameStore.Api/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/mostafakamaal/.nuget/NuGet/NuGet.Config"
